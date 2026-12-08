@@ -44,6 +44,20 @@ I dig into the data, find where the usual answer breaks, and ship a tool that sh
 Generated automatically from public repository data.
 
 <!-- DELIVERY-SNAPSHOT:START -->
+![Maintained projects](https://img.shields.io/badge/Maintained_projects-28-2563eb?style=for-the-badge)
+![Recently active](https://img.shields.io/badge/Active_30d-14-dc2626?style=for-the-badge)
+![Automated projects](https://img.shields.io/badge/Automated_projects-3-eab308?style=for-the-badge)
+![Automation health](https://img.shields.io/badge/Automation_health-3/3-2563eb?style=for-the-badge)
+
+### Work in practice
+
+| Work area | Example | What the product helps someone do |
+| --- | --- | --- |
+| Analytics & reporting | [btc-monitoring-dashboard](https://github.com/0xtrvkc/btc-monitoring-dashboard) | Check where BTC is in its cycle with 17 backtested indicators |
+| Scenario & risk tools | [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid cash flow, open inventory and range risk |
+| Productivity & workflows | [Fade-self-erasing-clipboard](https://github.com/0xtrvkc/Fade-self-erasing-clipboard) | Organize temporary content and control when it expires |
+
+<sub>Updated 2026-12-08 07:22 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
 <!-- DELIVERY-SNAPSHOT:END -->
 
 ![Project activity](assets/delivery-brief.svg)
@@ -51,11 +65,30 @@ Generated automatically from public repository data.
 ### Automated data pipelines
 
 <!-- WORKFLOW-TRACKER:START -->
+| Project | Scheduled workflows | Latest run | Status |
+| --- | --- | --- | --- |
+| [Profile](https://github.com/0xtrvkc/0xtrvkc/actions) | 2 scheduled workflows | 2026-12-08 | Healthy |
+| [BTC Loan Analyzer](https://github.com/0xtrvkc/btcLoanAnalyzer/actions) | 1 scheduled workflow | 2026-12-07 | Healthy |
+| [BTC Cycle Monitor](https://github.com/0xtrvkc/btc-monitoring-dashboard/actions) | 1 scheduled workflow | 2026-12-07 | Healthy |
 <!-- WORKFLOW-TRACKER:END -->
 
 ### Recently updated
 
 <!-- RECENT-REPOS:START -->
+| Project | What it helps with | Last code push |
+| --- | --- | ---
+| [btc-monitoring-dashboard](https://github.com/0xtrvkc/btc-monitoring-dashboard) | Track BTC halving-cycle position with 17 backtested indicators | 2026-12-08 |
+| [dynamic-btc-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard) | Interpret MVRV, cycles, and drawdowns | 2026-12-07 |
+| [BTC-Daily-Short-Call-Premium-Income-Checklist](https://github.com/0xtrvkc/BTC-Daily-Short-Call-Premium-Income-Checklist) | Review a daily BTC short-call checklist | 2026-12-07 |
+| [jote-pap](https://github.com/0xtrvkc/jote-pap) | Jote pap | 2026-12-05 |
+| [dynamic-btc-dxy-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-dxy-analytics-dashboard) | Explore BTC and DXY analytics | 2026-12-05 |
+| [btcLoanAnalyzer](https://github.com/0xtrvkc/btcLoanAnalyzer) | Compare BTC-loan LTV and repayment paths | 2026-12-05 |
+| [Portfolio](https://github.com/0xtrvkc/Portfolio) | Browse selected projects | 2026-12-04 |
+| [Jarn-Neow](https://jarn-neow.vercel.app) | Check forex strategy edge, risk of ruin, and safe position size | 2026-12-03 |
+| [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid returns, inventory, and range risk | 2026-12-02 |
+| [btcEmaCrossBacktest](https://github.com/0xtrvkc/btcEmaCrossBacktest) | Test dual-EMA crossover strategies | 2026-12-02 |
+| [funding-rate-watch](https://github.com/0xtrvkc/funding-rate-watch) | Funding rate watch | 2026-12-02 |
+| [btc-options-sandbox](https://github.com/0xtrvkc/btc-options-sandbox) | Study Friday 0DTE range and breach risk | 2026-11-24 |
 <!-- RECENT-REPOS:END -->
 
 ---
