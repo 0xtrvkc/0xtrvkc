@@ -27,7 +27,7 @@ TRACKED = {
     "btc-grid-sandbox": "BTC Grid Sandbox",
     "btc-options-sandbox": "BTC Options Sandbox",
     "btcLoanAnalyzer": "BTC Loan Analyzer",
-    "dynamic-btc-analytics-dashboard": "Dynamic BTC Analytics",
+    "btc-monitoring-dashboard": "BTC Cycle Monitor",
     "Fade-self-erasing-clipboard": "Fade",
 }
 
@@ -192,8 +192,8 @@ def main() -> None:
     )
     maintained_names = {repo["name"] for repo in maintained}
     featured = [
-        ("Analytics & reporting", "dynamic-btc-analytics-dashboard",
-         "Combine cycle, momentum and drawdown views for interpretation"),
+        ("Analytics & reporting", "btc-monitoring-dashboard",
+         "Check where BTC is in its cycle with 17 backtested indicators"),
         ("Scenario & risk tools", "btc-grid-sandbox",
          "Compare grid cash flow, open inventory and range risk"),
         ("Productivity & workflows", "Fade-self-erasing-clipboard",
