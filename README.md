@@ -1,137 +1,64 @@
 # Sirapob Dangpad
 
-### Data Analyst · AI-Assisted Product Builder · Project Management Candidate
+### I find problems in messy data, work out what's really going on, and build tools that answer the question, using AI to build them.
 
-Bangkok, Thailand · [cryptotrvkc@gmail.com](mailto:cryptotrvkc@gmail.com) · [Portfolio](https://0xtrvkc.github.io/Portfolio/) · [Project archive](https://github.com/0xtrvkc?tab=repositories)
+Bangkok, Thailand · [cryptotrvkc@gmail.com](mailto:cryptotrvkc@gmail.com) · [Portfolio](https://0xtrvkc.github.io/Portfolio/) · [All projects](https://github.com/0xtrvkc?tab=repositories)
 
-I turn unclear problems and messy data into structured analysis, understandable visuals, and usable decision-support tools.
+Most of my projects start the same way: a number looks convincing, and I don't trust it yet.
+A grid bot shows profit while its inventory is underwater. A famous indicator "calls every top" only in hindsight. A loan looks cheap until the price drops 30%.
+I dig into the data, find where the usual answer breaks, and ship a tool that shows the full picture, including the parts that make the result look worse.
 
-I use AI as an implementation partner. My contribution is defining the problem, structuring the data and logic, specifying features, checking assumptions and calculations, testing the user experience, and deciding what should improve. I do not position myself as a traditional software engineer who manually writes every line of code.
+**How I work**
 
-I am interested in data analyst and project-oriented roles where I can investigate questions, communicate findings, coordinate requirements, and carry useful work from early definition through launch and improvement.
+1. **Notice the problem.** Usually it's a question I had myself that the existing tools answered badly or not at all.
+2. **Analyze it.** Get the data, define the rules exactly (what counts as a "top"? which data was known on that day?), and test whether the idea holds up.
+3. **Build the answer.** I write the spec, logic and checks; AI writes most of the code. I review the calculations, edge cases and UX, and decide what ships.
+4. **Keep it honest and alive.** Backtests, in-sample warnings, daily data refreshes through GitHub Actions, and iteration after launch.
 
-## How I turn data into decisions
+![Question → data → analysis → visual → decision](assets/data-to-decision.svg)
 
-![A lightweight workflow showing question, data, analysis, visual, and decision stages](assets/data-to-decision.svg)
+## Problems I've worked on
 
-<sub>A static local SVG with no scripts, external requests, or client-side chart rendering.</sub>
-
-## What I can deliver
-
-- Convert stakeholder needs and loosely defined ideas into scope, priorities, milestones, and acceptance criteria
-- Break complex work into manageable releases while protecting the core user outcome
-- Coordinate research, data, design, implementation, testing, documentation, and release activities
-- Build clear dashboards and decision tools that make technical or financial information easier to act on
-- Prepare and explore data, define useful KPIs, compare scenarios, and communicate findings visually
-- Review calculations, edge cases, data assumptions, mobile behavior, and user flows before delivery
-- Improve products iteratively from observed problems and user feedback
-- Set up lightweight GitHub workflows for repeatable updates, checks, and deployments
-- Communicate findings in plain English and Thai for technical and non-technical audiences
-- Use AI-assisted development transparently to turn specifications and analysis into working prototypes
-
-## Project delivery experience
-
-### Independent Data, Project & Product Work
-
-- Scope and deliver web-based tools from problem definition through testing, documentation, and release
-- Manage a growing portfolio spanning market research, financial modelling, analytics, productivity, and education
-- Design for desktop and mobile users, emphasizing transparent assumptions and explainable results
-- Maintain projects after launch through bug fixes, workflow improvements, and new-data compatibility
-- Use AI to accelerate implementation while retaining ownership of requirements, analytical logic, validation, and product decisions
-
-## Selected project delivery
-
-| Project | Problem addressed | What I delivered |
+| Problem | What I found / built | Try it |
 | --- | --- | --- |
-| [BTC Grid Sandbox](https://0xtrvkc.github.io/btc-grid-sandbox/) | Grid returns can look profitable while inventory is underwater | A backtesting workspace focused on realized cash flow, open inventory, APR/APY, range behavior, and linked strategy inputs |
-| [BTC Options Sandbox](https://0xtrvkc.github.io/btc-options-sandbox/) | Historical spot data does not directly explain Friday 0DTE range risk | A research product with configurable tests, breach analysis, historical cases, reporting modes, and documentation |
-| [BTC Loan Analyzer](https://0xtrvkc.github.io/btcLoanAnalyzer/) | Collateral loans involve interacting price, LTV, repayment, and opportunity-cost decisions | A scenario modeller that makes trade-offs and outcomes visible |
-| [Dynamic BTC Analytics](https://0xtrvkc.github.io/dynamic-btc-analytics-dashboard/) | Cycle and on-chain indicators are difficult to interpret together | A responsive dashboard combining MVRV, momentum, drawdown, crossover, and cycle views |
-| [Fade](https://0xtrvkc.github.io/Fade-self-erasing-clipboard/) | Temporary notes and media become cluttered or persist too long | A manageable self-erasing clipboard with grouping, drag-and-drop, media handling, and responsive interaction |
+| **Where is Bitcoin in its cycle, and which indicators can I actually trust?** Dozens of cycle indicators, each shown on its own and rarely tested. | A cycle monitor with 17 on-chain, miner and trend indicators, one composite, and a backtest of every indicator against past tops and bottoms. It includes walk-forward (no future data) modes and flags in-sample results. Data refreshes daily. | [BTC Cycle Monitor](https://0xtrvkc.github.io/btc-monitoring-dashboard/) |
+| **Is MVRV cheap or expensive *right now*, and what usually happened next?** | A dashboard that ranks valuation against the last 4 years and shows the following 12 months for each zone. It compares scaled buying with plain DCA. | [Dynamic BTC Analytics](https://0xtrvkc.github.io/dynamic-btc-analytics-dashboard/) |
+| **Grid bots look profitable while the inventory they hold is losing money.** | A backtester that separates realized cash flow from open inventory, so the hidden loss is visible. | [BTC Grid Sandbox](https://0xtrvkc.github.io/btc-grid-sandbox/) |
+| **How often does BTC break a Friday 0DTE range?** Historical spot data doesn't answer this directly. | A research tool with configurable breach tests, historical cases and reporting modes. | [BTC Options Sandbox](https://0xtrvkc.github.io/btc-options-sandbox/) |
+| **What does a BTC-backed loan really cost** once price, LTV, repayment and opportunity cost interact? | A scenario modeller that shows the trade-offs side by side. | [BTC Loan Analyzer](https://0xtrvkc.github.io/btcLoanAnalyzer/) |
+| **Does my forex strategy have an edge, and how big a position can I take without ruin?** | A calculator for expectancy, risk of ruin and safe position size. | [Jarn-Neow](https://jarn-neow.vercel.app) |
+| **Temporary notes and screenshots pile up and never go away.** | A clipboard whose items erase themselves on a schedule. | [Fade](https://0xtrvkc.github.io/Fade-self-erasing-clipboard/) |
 
-## Project management strengths
+## What I'm good at
 
-| Area | Evidence from my work |
-| --- | --- |
-| Discovery & scope | Turn ambiguous ideas into explicit goals, constraints, inputs, outputs, and success conditions |
-| Planning & prioritization | Separate essential releases from later enhancements and preserve requested constraints |
-| Delivery ownership | Work across research, UX, implementation, validation, documentation, and release |
-| Risk & quality | Check formulas, edge cases, data freshness, future-data behavior, and user-facing explanations |
-| Stakeholder communication | Present complex material with clear language, structured reports, and beginner/advanced views |
-| Continuous improvement | Revisit shipped products, diagnose friction, and deliver focused iterations |
-| Automation | Use GitHub Actions and data-refresh workflows to reduce repetitive maintenance |
+- **Asking the right question.** Turning "this feels off" into a precise, testable definition.
+- **Working with data.** Collecting, cleaning, defining metrics, backtesting, and checking for look-ahead bias.
+- **Making it readable.** Charts and dashboards that someone can act on, with the assumptions written down.
+- **Shipping and maintaining.** Static sites, automated data pipelines (GitHub Actions), and continuous iteration.
+- **Building with AI.** I direct AI to write the code, then verify the output myself. I can read and adjust HTML, CSS, JavaScript and Python, and I'm open about how the work gets done.
 
-## Tools and working knowledge
-
-**Data & analysis:** data preparation, exploratory analysis, scenario modelling, KPI definition, research synthesis, dashboard design, Google Sheets
-
-**Delivery & product:** UX review, responsive design, testing, release iteration, GitHub, GitHub Actions
-
-**AI-assisted technical work:** practical working knowledge of HTML, CSS, JavaScript, Python, Chart.js, Firebase, REST APIs, and data visualization
-
+**Tools:** Python · JavaScript · Chart.js · GitHub Actions · REST APIs · Google Sheets · Firebase
 **Languages:** Thai (native) · English (working proficiency)
 
-## Delivery snapshot
+## Activity
 
-A concise portfolio view for quick stakeholder reporting. Metrics are generated from public repository and workflow data.
+Generated automatically from public repository data.
 
 <!-- DELIVERY-SNAPSHOT:START -->
-![Maintained projects](https://img.shields.io/badge/Maintained_projects-28-2563eb?style=for-the-badge)
-![Recently active](https://img.shields.io/badge/Active_30d-14-dc2626?style=for-the-badge)
-![Automated projects](https://img.shields.io/badge/Automated_projects-3-eab308?style=for-the-badge)
-![Automation health](https://img.shields.io/badge/Automation_health-3/3-2563eb?style=for-the-badge)
-
-### Work in practice
-
-| Work area | Example | What the product helps someone do |
-| --- | --- | --- |
-| Analytics & reporting | [dynamic-btc-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard) | Combine cycle, momentum and drawdown views for interpretation |
-| Scenario & risk tools | [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid cash flow, open inventory and range risk |
-| Productivity & workflows | [Fade-self-erasing-clipboard](https://github.com/0xtrvkc/Fade-self-erasing-clipboard) | Organize temporary content and control when it expires |
-
-<sub>Updated 2026-12-08 02:01 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
 <!-- DELIVERY-SNAPSHOT:END -->
 
+![Project activity](assets/delivery-brief.svg)
 
-### Stakeholder visual
-
-![Public project delivery brief](assets/delivery-brief.svg)
-
-This view refreshes daily from public GitHub repository metadata. It shows maintained repositories, projects pushed in the past 30 days, project mix, and the week of each repository's latest push. The source and UTC refresh time appear on the visual. A push indicates code activity, not a completed milestone; categories are inferred from repository names and descriptions.
-
-## Delivery operations
-
-This table tracks scheduled refreshes for selected projects. Open a project link to inspect its workflows and runs; the status reflects the latest scheduled run.
+### Automated data pipelines
 
 <!-- WORKFLOW-TRACKER:START -->
-| Project | Scheduled workflows | Latest run | Status |
-| --- | --- | --- | --- |
-| [Profile](https://github.com/0xtrvkc/0xtrvkc/actions) | 2 scheduled workflows | 2026-12-07 | Healthy |
-| [BTC Loan Analyzer](https://github.com/0xtrvkc/btcLoanAnalyzer/actions) | 1 scheduled workflow | 2026-12-07 | Healthy |
-| [Dynamic BTC Analytics](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard/actions) | 3 scheduled workflows | 2026-12-07 | Healthy |
 <!-- WORKFLOW-TRACKER:END -->
 
-## Recently updated projects
-
-The latest public code pushes, refreshed every six hours. Each project links to its repository or live product.
+### Recently updated
 
 <!-- RECENT-REPOS:START -->
-| Project | What it helps with | Last code push |
-| --- | --- | ---
-| [dynamic-btc-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard) | Interpret MVRV, cycles, and drawdowns | 2026-12-07 |
-| [btc-monitoring-dashboard](https://github.com/0xtrvkc/btc-monitoring-dashboard) | Track BTC halving-cycle position with 17 backtested indicators | 2026-12-07 |
-| [BTC-Daily-Short-Call-Premium-Income-Checklist](https://github.com/0xtrvkc/BTC-Daily-Short-Call-Premium-Income-Checklist) | Review a daily BTC short-call checklist | 2026-12-07 |
-| [jote-pap](https://github.com/0xtrvkc/jote-pap) | Jote pap | 2026-12-05 |
-| [dynamic-btc-dxy-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-dxy-analytics-dashboard) | Explore BTC and DXY analytics | 2026-12-05 |
-| [btcLoanAnalyzer](https://github.com/0xtrvkc/btcLoanAnalyzer) | Compare BTC-loan LTV and repayment paths | 2026-12-05 |
-| [Portfolio](https://github.com/0xtrvkc/Portfolio) | Browse selected projects | 2026-12-04 |
-| [Jarn-Neow](https://jarn-neow.vercel.app) | Check forex strategy edge, risk of ruin, and safe position size | 2026-12-03 |
-| [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid returns, inventory, and range risk | 2026-12-02 |
-| [btcEmaCrossBacktest](https://github.com/0xtrvkc/btcEmaCrossBacktest) | Test dual-EMA crossover strategies | 2026-12-02 |
-| [funding-rate-watch](https://github.com/0xtrvkc/funding-rate-watch) | Funding rate watch | 2026-12-02 |
-| [btc-options-sandbox](https://github.com/0xtrvkc/btc-options-sandbox) | Study Friday 0DTE range and breach risk | 2026-11-24 |
 <!-- RECENT-REPOS:END -->
 
 ---
 
-I build in public. Financial projects are research and educational tools, not investment advice.
+I build in public. Financial projects are research and education tools, not investment advice.
