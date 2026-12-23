@@ -45,7 +45,7 @@ Generated automatically from public repository data.
 
 <!-- DELIVERY-SNAPSHOT:START -->
 ![Maintained projects](https://img.shields.io/badge/Maintained_projects-27-2563eb?style=for-the-badge)
-![Recently active](https://img.shields.io/badge/Active_30d-12-dc2626?style=for-the-badge)
+![Recently active](https://img.shields.io/badge/Active_30d-11-dc2626?style=for-the-badge)
 ![Automated projects](https://img.shields.io/badge/Automated_projects-3-eab308?style=for-the-badge)
 ![Automation health](https://img.shields.io/badge/Automation_health-3/3-2563eb?style=for-the-badge)
 
@@ -56,7 +56,7 @@ Generated automatically from public repository data.
 | Scenario & risk tools | [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid cash flow, open inventory and range risk |
 | Productivity & workflows | [Fade-self-erasing-clipboard](https://github.com/0xtrvkc/Fade-self-erasing-clipboard) | Organize temporary content and control when it expires |
 
-<sub>Updated 2026-12-23 13:50 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
+<sub>Updated 2026-12-23 22:57 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
 <!-- DELIVERY-SNAPSHOT:END -->
 
 ![Project activity](assets/delivery-brief.svg)
