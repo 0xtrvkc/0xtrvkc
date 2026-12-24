@@ -44,8 +44,8 @@ I dig into the data, find where the usual answer breaks, and ship a tool that sh
 Generated automatically from public repository data.
 
 <!-- DELIVERY-SNAPSHOT:START -->
-![Maintained projects](https://img.shields.io/badge/Maintained_projects-27-2563eb?style=for-the-badge)
-![Recently active](https://img.shields.io/badge/Active_30d-11-dc2626?style=for-the-badge)
+![Maintained projects](https://img.shields.io/badge/Maintained_projects-28-2563eb?style=for-the-badge)
+![Recently active](https://img.shields.io/badge/Active_30d-12-dc2626?style=for-the-badge)
 ![Automated projects](https://img.shields.io/badge/Automated_projects-3-eab308?style=for-the-badge)
 ![Automation health](https://img.shields.io/badge/Automation_health-3/3-2563eb?style=for-the-badge)
 
@@ -56,7 +56,7 @@ Generated automatically from public repository data.
 | Scenario & risk tools | [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid cash flow, open inventory and range risk |
 | Productivity & workflows | [Fade-self-erasing-clipboard](https://github.com/0xtrvkc/Fade-self-erasing-clipboard) | Organize temporary content and control when it expires |
 
-<sub>Updated 2026-12-23 22:57 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
+<sub>Updated 2026-12-24 06:07 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
 <!-- DELIVERY-SNAPSHOT:END -->
 
 ![Project activity](assets/delivery-brief.svg)
@@ -76,10 +76,11 @@ Generated automatically from public repository data.
 <!-- RECENT-REPOS:START -->
 | Project | What it helps with | Last code push |
 | --- | --- | ---
+| [playsafe](https://github.com/0xtrvkc/playsafe) | Playsafe | 2026-12-24 |
+| [dynamic-btc-dxy-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-dxy-analytics-dashboard) | Explore BTC and DXY analytics | 2026-12-24 |
+| [BTC-Daily-Short-Call-Premium-Income-Checklist](https://github.com/0xtrvkc/BTC-Daily-Short-Call-Premium-Income-Checklist) | Review a daily BTC short-call checklist | 2026-12-24 |
 | [dynamic-btc-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard) | Interpret MVRV, cycles, and drawdowns | 2026-12-23 |
 | [btc-options-sandbox](https://github.com/0xtrvkc/btc-options-sandbox) | Study Friday 0DTE range and breach risk | 2026-12-23 |
-| [dynamic-btc-dxy-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-dxy-analytics-dashboard) | Explore BTC and DXY analytics | 2026-12-23 |
-| [BTC-Daily-Short-Call-Premium-Income-Checklist](https://github.com/0xtrvkc/BTC-Daily-Short-Call-Premium-Income-Checklist) | Review a daily BTC short-call checklist | 2026-12-23 |
 | [jote-pap](https://github.com/0xtrvkc/jote-pap) | Jote pap | 2026-12-21 |
 | [Portfolio](https://github.com/0xtrvkc/Portfolio) | Browse selected projects | 2026-12-15 |
 | [Jarn-Neow](https://jarn-neow.vercel.app) | Check forex strategy edge, risk of ruin, and safe position size | 2026-12-14 |
@@ -87,7 +88,6 @@ Generated automatically from public repository data.
 | [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid returns, inventory, and range risk | 2026-12-02 |
 | [btcEmaCrossBacktest](https://github.com/0xtrvkc/btcEmaCrossBacktest) | Test dual-EMA crossover strategies | 2026-12-02 |
 | [funding-rate-watch](https://github.com/0xtrvkc/funding-rate-watch) | Funding rate watch | 2026-12-02 |
-| [Fade-self-erasing-clipboard](https://github.com/0xtrvkc/Fade-self-erasing-clipboard) | Organize temporary notes and media | 2026-11-23 |
 <!-- RECENT-REPOS:END -->
 
 ---
