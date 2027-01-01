@@ -45,7 +45,7 @@ Generated automatically from public repository data.
 
 <!-- DELIVERY-SNAPSHOT:START -->
 ![Maintained projects](https://img.shields.io/badge/Maintained_projects-31-2563eb?style=for-the-badge)
-![Recently active](https://img.shields.io/badge/Active_30d-15-dc2626?style=for-the-badge)
+![Recently active](https://img.shields.io/badge/Active_30d-12-dc2626?style=for-the-badge)
 ![Automated projects](https://img.shields.io/badge/Automated_projects-3-eab308?style=for-the-badge)
 ![Automation health](https://img.shields.io/badge/Automation_health-3/3-2563eb?style=for-the-badge)
 
@@ -56,7 +56,7 @@ Generated automatically from public repository data.
 | Scenario & risk tools | [btc-grid-sandbox](https://github.com/0xtrvkc/btc-grid-sandbox) | Compare grid cash flow, open inventory and range risk |
 | Productivity & workflows | [Fade-self-erasing-clipboard](https://github.com/0xtrvkc/Fade-self-erasing-clipboard) | Organize temporary content and control when it expires |
 
-<sub>Updated 2027-01-01 06:57 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
+<sub>Updated 2027-01-01 19:53 UTC · Automation health means healthy or ready scheduled workflows among tracked production projects.</sub>
 <!-- DELIVERY-SNAPSHOT:END -->
 
 ![Project activity](assets/delivery-brief.svg)
@@ -66,9 +66,9 @@ Generated automatically from public repository data.
 <!-- WORKFLOW-TRACKER:START -->
 | Project | Scheduled workflows | Latest run | Status |
 | --- | --- | --- | --- |
-| [Profile](https://github.com/0xtrvkc/0xtrvkc/actions) | 2 scheduled workflows | 2026-12-31 | Healthy |
-| [BTC Options Sandbox](https://github.com/0xtrvkc/btc-options-sandbox/actions) | 1 scheduled workflow | 2026-12-31 | Healthy |
-| [BTC Loan Analyzer](https://github.com/0xtrvkc/btcLoanAnalyzer/actions) | 1 scheduled workflow | 2026-12-31 | Healthy |
+| [Profile](https://github.com/0xtrvkc/0xtrvkc/actions) | 2 scheduled workflows | 2027-01-01 | Healthy |
+| [BTC Options Sandbox](https://github.com/0xtrvkc/btc-options-sandbox/actions) | 1 scheduled workflow | 2027-01-01 | Healthy |
+| [BTC Loan Analyzer](https://github.com/0xtrvkc/btcLoanAnalyzer/actions) | 1 scheduled workflow | 2027-01-01 | Healthy |
 <!-- WORKFLOW-TRACKER:END -->
 
 ### Recently updated
@@ -76,12 +76,12 @@ Generated automatically from public repository data.
 <!-- RECENT-REPOS:START -->
 | Project | What it helps with | Last code push |
 | --- | --- | ---
+| [dynamic-btc-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard) | Interpret MVRV, cycles, and drawdowns | 2027-01-01 |
+| [btc-options-sandbox](https://github.com/0xtrvkc/btc-options-sandbox) | Study Friday 0DTE range and breach risk | 2027-01-01 |
 | [dogsplanet](https://dogsplanet-nu.vercel.app) | Dogsplanet | 2027-01-01 |
 | [dynamic-btc-dxy-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-dxy-analytics-dashboard) | Explore BTC and DXY analytics | 2027-01-01 |
 | [BTC-Daily-Short-Call-Premium-Income-Checklist](https://github.com/0xtrvkc/BTC-Daily-Short-Call-Premium-Income-Checklist) | Review a daily BTC short-call checklist | 2027-01-01 |
 | [playsafe](https://github.com/0xtrvkc/playsafe) | Free Claude skill that shows how you could lose money trading, and the smallest fix | 2026-12-31 |
-| [dynamic-btc-analytics-dashboard](https://github.com/0xtrvkc/dynamic-btc-analytics-dashboard) | Interpret MVRV, cycles, and drawdowns | 2026-12-31 |
-| [btc-options-sandbox](https://github.com/0xtrvkc/btc-options-sandbox) | Study Friday 0DTE range and breach risk | 2026-12-31 |
 | [ahimsaka](https://ahimsaka.vercel.app) | Ahimsaka | 2026-12-26 |
 | [spacemarun](https://github.com/0xtrvkc/spacemarun) | Spacemarun | 2026-12-26 |
 | [jote-pap](https://github.com/0xtrvkc/jote-pap) | Jote pap | 2026-12-21 |
